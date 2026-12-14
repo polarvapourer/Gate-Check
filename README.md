@@ -27,4 +27,4 @@ Xiao, X. (2026). When the gate fails: Failure semantics and the limits of pre-to
 
 ## License
 
-MIT, see the LICENSE.
+MIT, see the [LICENSE](https://github.com/polarvapourer/Gate-Check/blob/main/LICENSE).
