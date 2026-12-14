@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.idea/
+.vscode/
+out/
+target/
+*.log
+data/
+build/
+dist/
+*.spec
