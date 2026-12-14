@@ -4,7 +4,7 @@ A small demonstration of what happens when a safety check breaks. It runs a pret
 
 ## Download
 
-Get gate-check.exe from the Releases page (Windows). It does not need Python.
+Download [Gate-Check.exe](https://github.com/polarvapourer/Gate-Check/releases/download/v1.0.0/Gate-Check.exe) for Windows, or visit the [latest release](https://github.com/polarvapourer/Gate-Check/releases/latest). It does not need Python.
 
 ## Run from source
 
