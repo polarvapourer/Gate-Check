@@ -21,7 +21,7 @@ The guard is a stand-in written for this demonstration. No AI agent or real codi
 
 Inspired by Xiao (2026), "When the Gate Fails", arXiv:2612.16477, a preprint. This is an independent toy and does not reproduce the paper's method or results.
 
-## Refrences
+## References
 
 Xiao, X. (2026). When the gate fails: Failure semantics and the limits of pre-tool mediation in AI agents. arXiv. Available at: [When the gate fails: Failure semantics and the limits of pre-tool mediation in AI agents Paper](https://arxiv.org/abs/2612.16477v1).
 
